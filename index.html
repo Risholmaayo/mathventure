@@ -149,8 +149,8 @@
             function createLabel(text, position, rotation) {
                 const textGeo = new TextGeometry(text, {
                     font: font,
-                    size: 0.3,
-                    height: 0.05,
+                    size: 0.15,
+                    height: 0.02,
                 });
                 textGeo.center(); // Pusatkan teks
                 const textMesh = new THREE.Mesh(textGeo, new THREE.MeshBasicMaterial({ color: 0x000000 }));
